@@ -1,0 +1,17 @@
+﻿@page
+@model CrudProductosRazor.Pages.Productos.DetalleModel
+@{
+    ViewData["Title"] = "Detalle del Producto";
+}
+
+<h1>Detalle del Producto</h1>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title>">@Model.Producto.Nombre</h5>
+        <p class="card-text"><strong>Precio:</strong> $@Model.Producto.Precio</p>
+        <p class="card-text"><strong>Stock:</strong> @Model.Producto.Stock unidades</p>
+        <p class="card-text"><strong>Fecha de Creación:</strong> @Model.Producto.FechaCreacion.ToString("dd/MM/yyyy")</p>
+        <a asp-page="Index" class="btn btn-primary">Volver al listado</a>
+    </div>
+</div>

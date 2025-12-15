@@ -1,0 +1,25 @@
+﻿@page
+@model CrudProductosRazor.Pages.Productos.BorrarModel
+@{
+    ViewData["Title"] = "Borrar Producto";
+}
+
+<h1>Borrar Producto</h1>
+
+<h3>¿Estás seguro de que deseas borrar este producto?</h3>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Producto.Nombre</h5>
+        <p class="card-text">
+            <strong>Precio:</strong> @Model.Producto.Precio <br />
+            <strong>Stock:</strong> @Model.Producto.Stock <br />
+            <strong>Fecha de Creación:</strong> @Model.Producto.FechaCreacion.ToString("dd/MM/yyyy")
+        </p>
+    </div>
+</div>
+
+<form method="post">
+    <button type="submit" class="btn btn-danger">Borrar</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+</form>
